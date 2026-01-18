@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Callbreak Prime — Play Now</title>
+  <style>
+    :root {
+      --bg: radial-gradient(circle at 20% 20%, #1f2a4d 0%, #0f162c 35%, #0a0f1f 70%, #060912 100%);
+      --card: rgba(255, 255, 255, 0.06);
+      --text: #f5f7ff;
+      --muted: #b7c0e0;
+      --accent: #ffb347;
+      --accent-2: #7cf3d2;
+      --shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+      --radius: 18px;
+      font-family: "Manrope", "Space Grotesk", "DM Sans", "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; color: var(--text); background: var(--bg);
+      display: flex; justify-content: center; padding: 32px;
+    }
+    .frame {
+      width: min(1100px, 100%); background: linear-gradient(145deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+      border: 1px solid rgba(255,255,255,0.06); border-radius: 24px; padding: 36px;
+      box-shadow: var(--shadow); position: relative; overflow: hidden;
+    }
+    .glow { position: absolute; width: 420px; height: 420px; border-radius: 50%; filter: blur(120px); opacity: 0.35; }
+    .glow.one { background: #ffb347; top: -120px; right: -140px; }
+    .glow.two { background: #7cf3d2; bottom: -140px; left: -120px; }
+    header { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between; position: relative; z-index: 1; }
+    .logo {
+      display: flex; align-items: center; gap: 12px; padding: 12px 16px;
+      background: var(--card); border-radius: 999px; border: 1px solid rgba(255,255,255,0.08);
+    }
+    .logo span {
+      width: 38px; height: 38px; border-radius: 12px;
+      background: linear-gradient(135deg, #ffb347, #ff6f61); display: grid; place-items: center;
+      font-weight: 800; color: #0a0f1f; letter-spacing: -0.03em;
+    }
+    h1 { margin: 0; font-size: clamp(28px, 3vw, 38px); letter-spacing: -0.02em; }
+    .subtitle { margin: 6px 0 0; color: var(--muted); font-size: 16px; }
+    .pill {
+      display: inline-flex; gap: 8px; align-items: center; padding: 10px 14px;
+      background: var(--card); border-radius: 12px; color: var(--muted); border: 1px solid rgba(255,255,255,0.08);
+      font-weight: 700; letter-spacing: 0.01em;
+    }
+    .grid { display: grid; gap: 18px; margin: 28px 0 0; position: relative; z-index: 1;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .card {
+      background: var(--card); border-radius: var(--radius); padding: 18px;
+      border: 1px solid rgba(255,255,255,0.08); box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+    }
+    .card h3 { margin: 0 0 10px; font-size: 18px; }
+    .card p { margin: 0; color: var(--muted); line-height: 1.55; }
+    ul { padding-left: 18px; color: var(--muted); line-height: 1.55; margin: 6px 0 0; }
+    .cta {
+      display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; margin-top: 24px;
+      background: linear-gradient(135deg, #ffb347, #ff6f61); color: #0a0f1f; font-weight: 800;
+      border: none; border-radius: 14px; box-shadow: 0 12px 30px rgba(255, 160, 100, 0.35);
+      text-decoration: none; letter-spacing: 0.01em; transition: transform 160ms ease, box-shadow 160ms ease;
+    }
+    .cta:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(255, 160, 100, 0.45); }
+    .cta:active { transform: translateY(0); }
+    .badge { display: inline-flex; gap: 6px; align-items: center; padding: 8px 12px; border-radius: 12px;
+      background: rgba(255,255,255,0.06); color: var(--muted); font-weight: 700; }
+    footer { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; align-items: center; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <div class="glow one"></div>
+    <div class="glow two"></div>
+
+    <header>
+      <div>
+        <div class="logo"><span>C♠</span><strong>Callbreak Prime</strong></div>
+        <h1>Classic Callbreak, tuned for smooth mobile play</h1>
+        <p class="subtitle">Strategize your bids, win your tricks, climb the leaderboard. Offline single-player with smart bots and polished visuals.</p>
+      </div>
+      <div class="pill">No ads during gameplay · Lightweight · Offline-friendly</div>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Why you’ll like it</h3>
+        <ul>
+          <li>Fast, fair AI tuned for authentic Callbreak rules.</li>
+          <li>Clean UI with readable cards and smooth trick flow.</li>
+          <li>Play offline; no sign-up required.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Key features</h3>
+        <ul>
+          <li>Bid guidance with optional tutorial mode.</li>
+          <li>Scorecard with round history and replays.</li>
+          <li>Multiple languages (English, Hindi, Bengali, Marathi, Nepali, Assamese).</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Fair play</h3>
+        <p>Standard 52-card deck, spades as trump. No gimmicks—just skillful bidding and careful leads.</p>
+      </div>
+      <div class="card">
+        <h3>What’s new</h3>
+        <p>Improved ads flow, smoother call popup, polished onboarding with smarter locale defaults, and a privacy modal in About.</p>
+      </div>
+    </div>
+
+    <a class="cta" href="https://example.com/callbreak-prime-download" target="_blank" rel="noopener">
+      Download & Play
+      <span aria-hidden="true">→</span>
+    </a>
+    <footer>
+      <div class="badge">Size: ~20 MB</div>
+      <div class="badge">Platform: Android</div>
+      <div class="badge">Build: Expo/React Native</div>
+    </footer>
+  </div>
+</body>
+</html>
